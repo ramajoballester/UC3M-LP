@@ -1,13 +1,13 @@
 [
   {
     "referrer": "Google",
-    "count": 20,
-    "uniques": 16
+    "count": 16,
+    "uniques": 13
   },
   {
     "referrer": "lsi.uc3m.es",
     "count": 6,
-    "uniques": 2
+    "uniques": 3
   },
   {
     "referrer": "github.com",
