@@ -2,26 +2,20 @@
   {
     "path": "/ramajoballester/UC3M-LP",
     "title": "Overview",
-    "count": 33,
-    "uniques": 27
+    "count": 29,
+    "uniques": 23
   },
   {
     "path": "/ramajoballester/UC3M-LP/tree/main/sample",
     "title": "/tree/main/sample",
-    "count": 10,
-    "uniques": 9
+    "count": 9,
+    "uniques": 8
   },
   {
     "path": "/ramajoballester/UC3M-LP/blob/main/sample/00026.jpg",
     "title": "/blob/main/sample/00026.jpg",
-    "count": 7,
-    "uniques": 6
-  },
-  {
-    "path": "/ramajoballester/UC3M-LP/tree/main",
-    "title": "/tree/main",
-    "count": 5,
-    "uniques": 4
+    "count": 6,
+    "uniques": 5
   },
   {
     "path": "/ramajoballester/uc3m-lp",
@@ -30,16 +24,10 @@
     "uniques": 4
   },
   {
-    "path": "/ramajoballester/UC3M-LP/tree/main/scripts",
-    "title": "/tree/main/scripts",
+    "path": "/ramajoballester/UC3M-LP/tree/main",
+    "title": "/tree/main",
     "count": 3,
     "uniques": 3
-  },
-  {
-    "path": "/ramajoballester/UC3M-LP/tree/main/.github",
-    "title": "/tree/main/.github",
-    "count": 3,
-    "uniques": 2
   },
   {
     "path": "/ramajoballester/UC3M-LP/blob/main/LICENSE",
@@ -56,6 +44,18 @@
   {
     "path": "/ramajoballester/UC3M-LP/blob/main/sample/00026.json",
     "title": "/blob/main/sample/00026.json",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/ramajoballester/UC3M-LP/blob/main/sample/00064.jpg",
+    "title": "/blob/main/sample/00064.jpg",
+    "count": 2,
+    "uniques": 2
+  },
+  {
+    "path": "/ramajoballester/UC3M-LP/tree/main/scripts",
+    "title": "/tree/main/scripts",
     "count": 2,
     "uniques": 2
   }
