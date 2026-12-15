@@ -4668,14 +4668,14 @@
       "uniques": 6
     },
     {
-      "timestamp": "2026-11-30T00:00:00Z",
-      "count": 7,
-      "uniques": 6
-    },
-    {
       "timestamp": "2026-12-01T00:00:00Z",
       "count": 10,
       "uniques": 9
+    },
+    {
+      "timestamp": "2026-11-30T00:00:00Z",
+      "count": 7,
+      "uniques": 6
     },
     {
       "timestamp": "2026-12-02T00:00:00Z",
