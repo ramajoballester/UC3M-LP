@@ -1,13 +1,23 @@
 [
   {
     "referrer": "Google",
-    "count": 12,
-    "uniques": 11
+    "count": 11,
+    "uniques": 10
+  },
+  {
+    "referrer": "github.com",
+    "count": 10,
+    "uniques": 3
   },
   {
     "referrer": "lsi.uc3m.es",
-    "count": 6,
-    "uniques": 3
+    "count": 5,
+    "uniques": 2
+  },
+  {
+    "referrer": "Bing",
+    "count": 2,
+    "uniques": 2
   },
   {
     "referrer": "chatgpt.com",
@@ -15,12 +25,7 @@
     "uniques": 2
   },
   {
-    "referrer": "github.com",
-    "count": 2,
-    "uniques": 1
-  },
-  {
-    "referrer": "Bing",
+    "referrer": "search.brave.com",
     "count": 1,
     "uniques": 1
   }
