@@ -2,8 +2,8 @@
   {
     "path": "/ramajoballester/UC3M-LP",
     "title": "Overview",
-    "count": 35,
-    "uniques": 26
+    "count": 32,
+    "uniques": 24
   },
   {
     "path": "/ramajoballester/uc3m-lp",
@@ -42,6 +42,12 @@
     "uniques": 2
   },
   {
+    "path": "/ramajoballester/UC3M-LP/compare",
+    "title": "/compare",
+    "count": 2,
+    "uniques": 2
+  },
+  {
     "path": "/ramajoballester/UC3M-LP/tree/main",
     "title": "/tree/main",
     "count": 2,
@@ -50,12 +56,6 @@
   {
     "path": "/ramajoballester/UC3M-LP/blob/main/LICENSE",
     "title": "/blob/main/LICENSE",
-    "count": 1,
-    "uniques": 1
-  },
-  {
-    "path": "/ramajoballester/UC3M-LP/blob/main/README.md",
-    "title": "/blob/main/README.md",
     "count": 1,
     "uniques": 1
   }
