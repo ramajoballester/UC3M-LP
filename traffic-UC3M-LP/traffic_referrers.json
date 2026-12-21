@@ -1,8 +1,8 @@
 [
   {
     "referrer": "Google",
-    "count": 10,
-    "uniques": 9
+    "count": 9,
+    "uniques": 8
   },
   {
     "referrer": "github.com",
@@ -18,6 +18,11 @@
     "referrer": "chatgpt.com",
     "count": 2,
     "uniques": 2
+  },
+  {
+    "referrer": "lsi.uc3m.es",
+    "count": 2,
+    "uniques": 1
   },
   {
     "referrer": "search.brave.com",
