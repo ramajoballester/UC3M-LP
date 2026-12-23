@@ -2,8 +2,8 @@
   {
     "path": "/ramajoballester/UC3M-LP",
     "title": "Overview",
-    "count": 32,
-    "uniques": 24
+    "count": 34,
+    "uniques": 25
   },
   {
     "path": "/ramajoballester/uc3m-lp",
@@ -20,6 +20,12 @@
   {
     "path": "/ramajoballester/UC3M-LP/tree/main",
     "title": "/tree/main",
+    "count": 5,
+    "uniques": 4
+  },
+  {
+    "path": "/ramajoballester/UC3M-LP/blob/main/docs/dataset.png",
+    "title": "/blob/main/docs/dataset.png",
     "count": 4,
     "uniques": 4
   },
@@ -27,12 +33,6 @@
     "path": "/ramajoballester/UC3M-LP/blob/main/sample/00026.jpg",
     "title": "/blob/main/sample/00026.jpg",
     "count": 4,
-    "uniques": 3
-  },
-  {
-    "path": "/ramajoballester/UC3M-LP/blob/main/docs/dataset.png",
-    "title": "/blob/main/docs/dataset.png",
-    "count": 3,
     "uniques": 3
   },
   {
