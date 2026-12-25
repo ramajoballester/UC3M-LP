@@ -4718,14 +4718,14 @@
       "uniques": 6
     },
     {
-      "timestamp": "2026-12-10T00:00:00Z",
-      "count": 15,
-      "uniques": 9
-    },
-    {
       "timestamp": "2026-12-11T00:00:00Z",
       "count": 30,
       "uniques": 17
+    },
+    {
+      "timestamp": "2026-12-10T00:00:00Z",
+      "count": 15,
+      "uniques": 9
     },
     {
       "timestamp": "2026-12-12T00:00:00Z",
